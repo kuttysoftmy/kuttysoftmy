@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" width="480" height="156" role="img" aria-label="pome-twins Repository Card">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a101f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="476" height="152" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.4"/>
+  <rect x="2" y="2" width="476" height="3" rx="1.5" fill="#818cf8" opacity="0.8"/>
+
+  <text x="26" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#f8fafc">pome-twins</text>
+  <rect x="318" y="22" width="136" height="24" rx="12" fill="#1e293b"/>
+  <text x="386" y="38" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="600" fill="#a5b4fc">Agent Simulation</text>
+
+  <text x="26" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#94a3b8">Self-hostable Digital Twins of external APIs</text>
+  <text x="26" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#94a3b8">for deterministic E2E &amp; AI agent testing.</text>
+
+  <circle cx="32" cy="130" r="5" fill="#3b82f6"/>
+  <text x="44" y="134" font-family="'SF Mono', ui-monospace, monospace" font-size="12" fill="#cbd5e1">TypeScript</text>
+  <text x="454" y="134" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#64748b">kuttysoftmy/pome-twins -&gt;</text>
+</svg>

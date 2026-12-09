@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Tamil Selvan P - kuttysoftmy GitHub Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="55%" stop-color="#0a1226"/>
+      <stop offset="100%" stop-color="#070d1c"/>
+    </linearGradient>
+    <radialGradient id="auroraCyan" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraAmber" cx="84%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#a855f7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#090e1c" stop-opacity="0.96"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="996" height="316" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer obsidian frame -->
+  <rect x="2" y="2" width="996" height="316" rx="20" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Auroras -->
+    <rect x="0" y="0" width="1000" height="320" fill="url(#auroraCyan)"/>
+    <rect x="0" y="0" width="1000" height="320" fill="url(#auroraAmber)"/>
+
+    <!-- Subtle cyber perspective grid at bottom -->
+    <g stroke="#1e293b" stroke-opacity="0.45" stroke-width="1">
+      <line x1="0" y1="245" x2="1000" y2="245"/>
+      <line x1="0" y1="268" x2="1000" y2="268"/>
+      <line x1="0" y1="294" x2="1000" y2="294"/>
+      <line x1="500" y1="220" x2="80" y2="320"/>
+      <line x1="500" y1="220" x2="220" y2="320"/>
+      <line x1="500" y1="220" x2="360" y2="320"/>
+      <line x1="500" y1="220" x2="500" y2="320"/>
+      <line x1="500" y1="220" x2="640" y2="320"/>
+      <line x1="500" y1="220" x2="780" y2="320"/>
+      <line x1="500" y1="220" x2="920" y2="320"/>
+    </g>
+
+    <!-- Twinkling stars -->
+    <circle cx="92" cy="46" r="1.4" fill="#67e8f9" opacity="0.7">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="240" cy="34" r="1.1" fill="#e2e8f0" opacity="0.5">
+      <animate attributeName="opacity" values="0.15;0.75;0.15" dur="4.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="430" cy="52" r="1.5" fill="#fbbf24" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="515" cy="28" r="1.2" fill="#22d3ee" opacity="0.6">
+      <animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="945" cy="36" r="1.3" fill="#34d399" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle Tamil cultural watermark -->
+    <text x="38" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="88" font-weight="800" fill="#22d3ee" opacity="0.05" letter-spacing="4">தமிழ்</text>
+
+    <!-- Animated top-edge neon beam -->
+    <rect x="0" y="2" width="1000" height="2" fill="url(#accentLine)">
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Left Column: Identity -->
+    <g transform="translate(46, 48)">
+      <!-- Live status pill -->
+      <rect x="0" y="0" width="352" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="16" cy="14" r="7" fill="#10b981" opacity="0.25">
+        <animate attributeName="r" values="4;10;4" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;0;0.35" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="18" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" letter-spacing="0.8">ONLINE · SECURITY &amp; SYSTEMS BUILDER</text>
+
+      <!-- Name -->
+      <text x="0" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.6">TAMIL SELVAN P</text>
+
+      <!-- Handle & Domain -->
+      <text x="0" y="108" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="15" font-weight="600" fill="#22d3ee">@kuttysoftmy</text>
+      <text x="122" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" fill="#64748b">·</text>
+      <text x="136" y="108" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="14.5" fill="#fbbf24">kuttysoft.com</text>
+      <text x="266" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" fill="#64748b">·</text>
+      <text x="280" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#cbd5e1">India</text>
+
+      <!-- Tagline -->
+      <text x="0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#94a3b8">Crafting native macOS utilities, autonomous AI tooling,</text>
+      <text x="0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#94a3b8">and pragmatic cross-platform infrastructure.</text>
+
+      <!-- Tech Pill Strip -->
+      <g transform="translate(0, 192)" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600">
+        <rect x="0" y="0" width="68" height="26" rx="7" fill="#0f172a" stroke="#334155"/>
+        <text x="34" y="17" text-anchor="middle" fill="#fb923c">Swift</text>
+
+        <rect x="78" y="0" width="76" height="26" rx="7" fill="#0f172a" stroke="#334155"/>
+        <text x="116" y="17" text-anchor="middle" fill="#38bdf8">Python</text>
+
+        <rect x="164" y="0" width="52" height="26" rx="7" fill="#0f172a" stroke="#334155"/>
+        <text x="190" y="17" text-anchor="middle" fill="#22d3ee">Go</text>
+
+        <rect x="226" y="0" width="102" height="26" rx="7" fill="#0f172a" stroke="#334155"/>
+        <text x="277" y="17" text-anchor="middle" fill="#818cf8">TypeScript</text>
+
+        <rect x="338" y="0" width="96" height="26" rx="7" fill="#0f172a" stroke="#334155"/>
+        <text x="386" y="17" text-anchor="middle" fill="#34d399">Shell / C++</text>
+      </g>
+    </g>
+
+    <!-- Right Column: Floating Glass Terminal -->
+    <g transform="translate(556, 46)">
+      <rect x="0" y="0" width="400" height="226" rx="14" fill="url(#termBg)" stroke="#334155" stroke-width="1.2"/>
+      <!-- Title bar -->
+      <path d="M 1 14 Q 1 1 14 1 L 386 1 Q 399 1 399 14 L 399 34 L 1 34 Z" fill="#111827"/>
+      <line x1="1" y1="34" x2="399" y2="34" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="20" cy="17.5" r="5.5" fill="#ef4444"/>
+      <circle cx="38" cy="17.5" r="5.5" fill="#f59e0b"/>
+      <circle cx="56" cy="17.5" r="5.5" fill="#10b981"/>
+      <text x="200" y="21.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" fill="#64748b">kuttysoftmy — zsh</text>
+
+      <!-- Terminal Content -->
+      <g transform="translate(18, 58)" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="12.5">
+        <text x="0" y="0" fill="#22d3ee">$</text>
+        <text x="14" y="0" fill="#f8fafc">neofetch --profile kuttysoftmy</text>
+
+        <text x="0" y="28" fill="#64748b">role    :</text>
+        <text x="82" y="28" fill="#e2e8f0">Security Researcher &amp; Builder</text>
+
+        <text x="0" y="52" fill="#64748b">rig     :</text>
+        <text x="82" y="52" fill="#fbbf24">Apple Silicon M4 · Linux · Win</text>
+
+        <text x="0" y="76" fill="#64748b">craft   :</text>
+        <text x="82" y="76" fill="#34d399">Native Apps · AI · Infra</text>
+
+        <text x="0" y="100" fill="#64748b">motto   :</text>
+        <text x="82" y="100" fill="#c084fc">Ship things that actually run.</text>
+
+        <text x="0" y="136" fill="#22d3ee">$</text>
+        <text x="14" y="136" fill="#94a3b8">building next tool...</text>
+        <rect x="176" y="124" width="8" height="15" rx="1.5" fill="#22d3ee">
+          <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+  </g>
+</svg>

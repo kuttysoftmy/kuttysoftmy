@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-label="GitHub Live Telemetry Dashboard">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c19"/>
+      <stop offset="100%" stop-color="#0d1527"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="264" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Panel 1: Telemetry -->
+  <g transform="translate(2, 2)">
+    <rect x="0" y="0" width="316" height="232" rx="16" fill="url(#panelBg)" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="24" y="34" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#22d3ee" letter-spacing="1.2">01 · GITHUB TELEMETRY</text>
+    <line x1="24" y1="48" x2="292" y2="48" stroke="#1e293b"/>
+
+    <g transform="translate(24, 72)">
+      <rect x="0" y="0" width="128" height="62" rx="10" fill="#0f172a" stroke="#1e293b"/>
+      <text x="14" y="22" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#64748b">PUBLIC REPOS</text>
+      <text x="14" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#f8fafc">250</text>
+
+      <rect x="140" y="0" width="128" height="62" rx="10" fill="#0f172a" stroke="#1e293b"/>
+      <text x="154" y="22" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#64748b">ORIGINALS</text>
+      <text x="154" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#38bdf8">37</text>
+
+      <rect x="0" y="74" width="128" height="62" rx="10" fill="#0f172a" stroke="#1e293b"/>
+      <text x="14" y="96" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#64748b">ORIG STARS</text>
+      <text x="14" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#fbbf24">4</text>
+
+      <rect x="140" y="74" width="128" height="62" rx="10" fill="#0f172a" stroke="#1e293b"/>
+      <text x="154" y="96" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#64748b">FOLLOWERS</text>
+      <text x="154" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#34d399">5</text>
+    </g>
+  </g>
+
+  <!-- Panel 2: Language Arsenal -->
+  <g transform="translate(334, 2)">
+    <rect x="0" y="0" width="332" height="232" rx="16" fill="url(#panelBg)" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="24" y="34" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#a855f7" letter-spacing="1.2">02 · LANGUAGE ARSENAL</text>
+    <line x1="24" y1="48" x2="308" y2="48" stroke="#1e293b"/>
+
+    <text x="24" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94a3b8">Original public repositories distribution</text>
+
+    <g transform="translate(34, 90)" clip-path="url(#barClip)">
+      <rect x="0" y="0" width="264" height="10" fill="#1e293b"/>
+      <rect x="0.0" y="0" width="132.0" height="10" fill="#eab308"/><rect x="132.0" y="0" width="49.5" height="10" fill="#34d399"/><rect x="181.5" y="0" width="33.0" height="10" fill="#f97316"/><rect x="214.5" y="0" width="33.0" height="10" fill="#94a3b8"/><rect x="247.5" y="0" width="16.5" height="10" fill="#3b82f6"/>
+    </g>
+
+    <g transform="translate(34, 122)">
+      <g transform="translate(0, 0)"><circle cx="5" cy="5" r="4.5" fill="#eab308"/><text x="16" y="9" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#e2e8f0">JavaScript</text><text x="122" y="9" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="11" fill="#64748b">50%</text></g><g transform="translate(136, 0)"><circle cx="5" cy="5" r="4.5" fill="#34d399"/><text x="16" y="9" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#e2e8f0">Shell</text><text x="122" y="9" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="11" fill="#64748b">19%</text></g><g transform="translate(0, 28)"><circle cx="5" cy="5" r="4.5" fill="#f97316"/><text x="16" y="9" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#e2e8f0">Swift</text><text x="122" y="9" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="11" fill="#64748b">12%</text></g><g transform="translate(136, 28)"><circle cx="5" cy="5" r="4.5" fill="#94a3b8"/><text x="16" y="9" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#e2e8f0">Hack</text><text x="122" y="9" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="11" fill="#64748b">12%</text></g><g transform="translate(0, 56)"><circle cx="5" cy="5" r="4.5" fill="#3b82f6"/><text x="16" y="9" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#e2e8f0">TypeScript</text><text x="122" y="9" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="11" fill="#64748b">6%</text></g>
+    </g>
+
+    <text x="24" y="214" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#475569">AUTO-SYNCED: 2026-12-09 17:27 UTC</text>
+  </g>
+
+  <!-- Panel 3: Focus Radar -->
+  <g transform="translate(682, 2)">
+    <rect x="0" y="0" width="316" height="232" rx="16" fill="url(#panelBg)" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="24" y="34" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#10b981" letter-spacing="1.2">03 · FOCUS RADAR</text>
+    <line x1="24" y1="48" x2="292" y2="48" stroke="#1e293b"/>
+
+    <!-- Animated radar rings -->
+    <g transform="translate(88, 134)">
+      <circle cx="0" cy="0" r="52" fill="none" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="0" cy="0" r="34" fill="none" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="0" cy="0" r="16" fill="none" stroke="#10b981" stroke-opacity="0.35" stroke-width="1"/>
+      <line x1="-54" y1="0" x2="54" y2="0" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="-54" x2="0" y2="54" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="0" cy="0" r="10" fill="none" stroke="#22d3ee" stroke-width="1.5">
+        <animate attributeName="r" values="8;52" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="4" fill="#10b981"/>
+      <circle cx="24" cy="-18" r="3" fill="#22d3ee"/>
+      <circle cx="-26" cy="20" r="3" fill="#fbbf24"/>
+      <circle cx="18" cy="28" r="3" fill="#a855f7"/>
+    </g>
+
+    <!-- Focus domain labels -->
+    <g transform="translate(162, 86)" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5">
+      <rect x="0" y="0" width="130" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <circle cx="12" cy="12" r="3.5" fill="#22d3ee"/>
+      <text x="23" y="16" fill="#e2e8f0">macOS Native</text>
+
+      <rect x="0" y="32" width="130" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <circle cx="12" cy="44" r="3.5" fill="#a855f7"/>
+      <text x="23" y="48" fill="#e2e8f0">AI &amp; Agents</text>
+
+      <rect x="0" y="64" width="130" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <circle cx="12" cy="76" r="3.5" fill="#10b981"/>
+      <text x="23" y="80" fill="#e2e8f0">Sec Research</text>
+
+      <rect x="0" y="96" width="130" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <circle cx="12" cy="108" r="3.5" fill="#fbbf24"/>
+      <text x="23" y="112" fill="#e2e8f0">Automation</text>
+    </g>
+  </g>
+</svg>
